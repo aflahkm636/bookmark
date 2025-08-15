@@ -1,0 +1,40 @@
+{
+  "bookmarks": [
+    {
+      "id": "1",
+      "title": "React Documentation",
+      "url": "https://reactjs.org",
+      "category": "development"
+    },
+    {
+      "id": "2",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "category": "reference"
+    },
+    {
+      "id": "3",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "category": "reference"
+    },
+    {
+      "id": "4",
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "category": "reference"
+    },
+    {
+      "id": "1755246180450",
+      "title": "asdf",
+      "url": "https://reactjs.org",
+      "category": "ghhh"
+    },
+    {
+      "id": "1755246670445",
+      "title": "fsdfg",
+      "url": "dfgdfg",
+      "category": "Diecast Cars"
+    }
+  ]
+}
